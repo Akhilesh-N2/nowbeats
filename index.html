@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- style.css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- font awsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cal+Sans&family=Fleur+De+Leah&family=Lexend+Exa:wght@100..900&family=Limelight&display=swap"
+        rel="stylesheet">
+    <title>Headphones</title>
+</head>
+
+<body>
+    <section class="bg-[url(./images/gradient.png)] min-h-screen">
+        <nav class="flex items-center  px-9 py-5 ">
+            <!-- logo -->
+            <img class="w-20 cursor-pointer" src="./images/skull-headphone-logo.png" alt="logo">
+            <!-- Items -->
+            <ul class="flex-1 text-center md-flex ">
+                <li class="list-none inline-block navItems font1"><a class="text-900-neutral px-2" href="">Home</a></li>
+                <li class="list-none inline-block navItems font1"><a class="text-900-neutral px-2" href="">About</a>
+                </li>
+                <li class="list-none inline-block navItems font1"><a class="text-900-neutral px-2" href="">Features</a>
+                </li>
+                <li class="list-none inline-block navItems font1"><a class="text-900-neutral px-2 me-20"
+                        href="">Contacts</a></li>
+            </ul>
+            <!-- Cart -->
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <div class="md:hidden">
+                <label for="menu-toggle" class="cursor-pointer text-2xl">☰</label>
+            </div>
+
+            <input type="checkbox" id="menu-toggle" class="hidden peer" />
+
+            <div class="hidden peer-checked:block md:hidden bg-white px-4 pb-4">
+                <a href="#" class="block py-2 text-gray-600 hover:text-gray-900">Home</a>
+                <a href="#" class="block py-2 text-gray-600 hover:text-gray-900">About</a>
+                <a href="#" class="block py-2 text-gray-600 hover:text-gray-900">Services</a>
+                <a href="#" class="block py-2 text-gray-600 hover:text-gray-900">Contact</a>
+            </div>
+        </nav>
+
+        <section class="relative flex flex-col items-center justify-center text-center py-16">
+            <h2 class="text-9xl font-bold relative z-0 opacity-40 font2">
+                Aura Part II
+            </h2>
+
+            <div class="relative z-10 -mt-20">
+                <img src="./images/sony-wh.png" alt="headphones" class="w-100 mx-auto">
+
+                <h3
+                    class="absolute inset-0 flex items-center justify-center text-8xl font-semibold text-white drop-shadow-lg pt-20 font3">
+                    Immersive Sound
+                </h3>
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-20 max-w-7xl mx-auto mt-40">
+
+                <!-- Feature Card 1 -->
+                <div class="bg-gray-100 rounded-2xl p-6 text-center">
+                    <p class="text-lg font-medium mb-4">
+                        Deep lows. Lush mids. Airy highs. All perfectly in balance.
+                    </p>
+                    <img src="./images/sony-wh-b.png" alt="Feature 1"
+                        class="rounded-xl mx-auto transform transform duration-300 hover:scale-105">
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="bg-orange-100 rounded-2xl p-6 text-center">
+                    <p class="text-lg font-medium mb-4">
+                        Silence distractions. Control everything with a gentle tap.
+                    </p>
+                    <img src="./images/sony-wh-t.png" alt="Feature 2"
+                        class="rounded-xl mx-auto transform transform duration-300 hover:scale-105">
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="bg-green-100 rounded-2xl p-6 text-center">
+                    <p class="text-lg font-medium mb-4">
+                        Thoughtfully made with high-quality, plastic-free materials.
+                    </p>
+                    <img src="./images/sony-wh-dc.png" alt="Feature 3"
+                        class="rounded-xl mx-auto transform transform duration-300 hover:scale-105">
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-black/90 text-gray-300 py-10 mt-20">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10 text-center md:text-left">
+
+                <!-- Logo & Tagline -->
+                <div>
+                    <img src="./images/skull-headphone-logo.png" alt="Logo" class="w-16 mx-auto md:mx-0 mb-4">
+                    <p class="text-sm text-gray-400">
+                        Redefining sound with elegance and power.
+                    </p>
+                </div>
+
+                <!-- Navigation -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-white">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="hover:text-white transition">About</a></li>
+                        <li><a href="#" class="hover:text-white transition">Features</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Socials -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-white">Follow Us</h4>
+                    <div class="flex justify-center md:justify-start space-x-5 text-xl">
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-gray-700 mt-10 pt-5 text-center text-sm text-gray-500">
+                © 2025 Aura Headphones. All rights reserved.
+            </div>
+        </footer>
+
+
+
+    </section>
+</body>
+
+</html>
